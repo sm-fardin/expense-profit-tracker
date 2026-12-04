@@ -1,0 +1,28 @@
+{
+  "name": "Expense & Profit Tracker \u2014 SM Fardin",
+  "short_name": "Expense Tracker",
+  "description": "Expense & Profit Tracker by SM Fardin, Dhaka, Bangladesh.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#5b7fa6",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
